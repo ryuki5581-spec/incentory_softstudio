@@ -1,0 +1,1 @@
+# incentory_softstudio
